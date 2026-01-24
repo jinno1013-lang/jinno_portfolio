@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JINNO AYA Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header / Nav -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="brand" aria-label="トップへ">
+        <img class="brand-logo" src="images/jinnoaya.png" alt="JINNO AYA" />
+      </a>
+    
+      <!-- ✅ PC用メニュー（今のまま） -->
+      <ul class="nav-links">
+        <li><a href="#works">works</a></li>
+        <li><a href="#skill">skill</a></li>
+        <li><a href="#about">about</a></li>
+        <li><a href="#contact">contact</a></li>
+      </ul>
+    
+      <!-- ✅ スマホ用：ハンバーガーボタン -->
+      <button class="nav-toggle" type="button" aria-label="メニューを開く" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    
+      <!-- ✅ スマホ用：開いたメニュー（画像の縦リスト） -->
+      <div class="mobile-menu" aria-hidden="true">
+        <div class="mobile-menu__bar">
+          <span class="mobile-menu__brand">JINNO AYA</span>
+    
+          <button class="mobile-menu__close" type="button" aria-label="メニューを閉じる">
+            ×
+          </button>
+        </div>
+    
+        <ul class="mobile-menu__list">
+          <li><a href="#works" class="mobile-menu__link">works</a></li>
+          <li><a href="#skill" class="mobile-menu__link">skill</a></li>
+          <li><a href="#about" class="mobile-menu__link">about</a></li>
+          <li><a href="#contact" class="mobile-menu__link">contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <img class="hero-image" src="images/main.png" alt="メイン画像" />
+        <p class="hero-subtext">
+          ただ作るのではなく、<br />
+          「誰に」「何を」「どのように届けるか」を大切に。
+        </p>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <!-- WORKS -->
+    <section class="works" id="works">
+      <div class="container">
+        <header class="section-head">
+          <h2 class="section-title">WORKS</h2>
+          <p class="section-subtitle">制作物</p>
+        </header>
+
+        <div class="works-grid">
+          <article class="work-card">
+            <span class="work-badge">実案件</span>
+            <div class="work-image">
+              <img src="images/works1.png" alt="サウナ広告バナー" />
+            </div>
+            <h3 class="work-title">サウナ広告バナー</h3>
+            <ul class="tags">
+              <li class="tag">#Photoshop</li>
+              <li class="tag">#広告banner</li>
+            </ul>
+          </article>
+
+          <article class="work-card">
+            <span class="work-badge">実案件</span>
+            <div class="work-image">
+              <img src="images/works2.png" alt="グランピング広告バナー" />
+            </div>
+            <h3 class="work-title">グランピング広告バナー</h3>
+            <ul class="tags">
+              <li class="tag">#Photoshop</li>
+              <li class="tag">#広告banner</li>
+            </ul>
+          </article>
+
+          <article class="work-card">
+            <div class="work-image">
+              <img src="images/works3.png" alt="コーヒー定期便の広告" />
+            </div>
+            <h3 class="work-title">コーヒー定期便の広告</h3>
+            <ul class="tags">
+              <li class="tag">#Photoshop</li>
+              <li class="tag">#SNSbanner</li>
+            </ul>
+          </article>
+
+          <article class="work-card">
+            <div class="work-image">
+              <img src="images/works4.png" alt="アウトドアフェスバナー" />
+            </div>
+            <h3 class="work-title">アウトドアフェスバナー</h3>
+            <ul class="tags">
+              <li class="tag">#figma</li>
+              <li class="tag">#広告banner</li>
+            </ul>
+          </article>
+
+          <article class="work-card">
+            <div class="work-image">
+              <img src="images/works5.png" alt="美容液バナー" />
+            </div>
+            <h3 class="work-title">美容液バナー</h3>
+            <ul class="tags">
+              <li class="tag">#Photoshop</li>
+              <li class="tag">#広告banner</li>
+            </ul>
+          </article>
+
+          <article class="work-card">
+            <div class="work-image">
+              <img src="images/works6.png" alt="デザインスクールバナー" />
+            </div>
+            <h3 class="work-title">デザインスクールバナー</h3>
+            <ul class="tags">
+              <li class="tag">#Photoshop</li>
+              <li class="tag">#広告banner</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILL -->
+    <section id="skill" class="skill-section">
+      <div class="container">
+        <h2 class="section-title">SKILL</h2>
+        <p class="section-subtitle">出来ること</p>
+
+        <div class="skill-list">
+          <div class="skill-item">
+            <div class="skill-icon">
+              <img src="images/Photoshoplogo.png" alt="Photoshop">
+            </div>
+            <div class="skill-text">
+              <h3>Photoshop</h3>
+              <p>広告・SNS投稿画像の作成や、<br>ファーストビューの作成が可能</p>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-icon">
+              <img src="images/figmalogo.png" alt="Figma">
+            </div>
+            <div class="skill-text">
+              <h3>Figma</h3>
+              <p>バナー作成やワイヤーフレーム、<br>LP・WEBサイト制作が可能</p>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-icon">
+              <img src="images/canvalogo.png" alt="Canva">
+            </div>
+            <div class="skill-text">
+              <h3>Canva</h3>
+              <p>SNS画像作成やテンプレート作成<br>などの作成が可能</p>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-icon">
+              <img src="images/wordpresslogo.png" alt="WordPress">
+            </div>
+            <div class="skill-text">
+              <h3>WordPress</h3>
+              <p>デザイン反映・カスタマイズ・<br>構築を行います</p>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-icon">
+              <img src="images/htmlcsslogo.png" alt="HTML CSS">
+            </div>
+            <div class="skill-text">
+              <h3>HTML/CSS</h3>
+              <p>デザインを忠実に再現し、<br>レスポンシブ対応が可能です</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">ABOUT</h2>
+        <p class="section-subtitle">私のこと</p>
+
+        <div class="about-hero">
+          <div class="about-hero__inner">
+            <div class="about-hero__icon">
+              <img src="images/icon.png" alt="神野 綾 アイコン">
+            </div>
+
+            <div class="about-hero__text">
+              <h3 class="about-hero__name">
+                神野&nbsp;綾 <span>JINNO&nbsp;AYA</span>
+              </h3>
+              <p>
+                神奈川県在住。アパレル企業や飲食店で接客業を7年間経験。<br>
+                現在はフォトスタジオ業界でプロモーション担当として２年間従事したのち、<br class="about-text">
+                WEBデザインに興味を持ち、SAMURAI ENGINEERにて、<br>
+                デザイン・コーディングを勉強中。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-images">
+          <picture>
+            <source media="(min-width: 768px)" srcset="images/about-images.png">
+            <img src="images/about-images2.png">
+          </picture>
+          
+        </div>
+
+        <div class="about-heading">
+          <span class="about-heading__line"></span>
+          <h3 class="about-heading__title">私の強み</h3>
+          <span class="about-heading__line"></span>
+        </div>
+
+        <div class="strength">
+          <article class="strength__card">
+            <p class="strength__kicker">７年間の接客経験から</p>
+            <h4 class="strength__title">“ニーズを汲みとる力”</h4>
+            <span class="strength__rule" aria-hidden="true"></span>
+            <p class="strength__text">
+              アパレルや飲食の接客では、自分は本意の会話ではなく、7：3でお客様のお話を聞き、
+              ニーズという課題を深掘することでお客様の課題解決や、信頼関係を築くことが得意です。
+            </p>
+          </article>
+
+          <article class="strength__card">
+            <p class="strength__kicker">プロモーション経験での</p>
+            <h4 class="strength__title">“伝わる表現力”</h4>
+            <span class="strength__rule" aria-hidden="true"></span>
+            <p class="strength__text">
+              フォトスタジオ業界でのプロモーション担当全般を経験したことから、ただ作るではなく、
+              「どうしたら伝わるか」やターゲットを意識したワードや構成を考えることが得意です。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT（mainの外に出すのがポイント） -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2 class="section-title">CONTACT</h2>
+      <p class="section-subtitle">お問い合わせ</p>
+  
+      <div class="contact-icons">
+        <!-- Instagram -->
+        <a 
+          href="https://www.instagram.com/あなたのインスタID/" 
+          class="contact-icon" 
+          aria-label="Instagram"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="images/instagramlogo.png" alt="Instagram">
+        </a>
+  
+        <!-- Mail -->
+        <a 
+          href="mailto:jinno1013@gmail.com" 
+          class="contact-icon" 
+          aria-label="Email"
+        >
+          <img src="images/maillogo.png" alt="Email">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-image">
+      <img src="images/footer.png" alt="フッター画像">
+    </div>
+
+    <div class="footer-bar">
+      <img src="images/jinnoaya.png" alt="フッターロゴ">
+    </div>
+  </footer>
+
+  <script>
+    const toggleBtn = document.querySelector(".nav-toggle");
+    const menu = document.querySelector(".mobile-menu");
+    const closeBtn = document.querySelector(".mobile-menu__close");
+    const links = document.querySelectorAll(".mobile-menu__link");
+  
+    function openMenu(){
+      document.body.classList.add("menu-open");
+      toggleBtn.setAttribute("aria-expanded", "true");
+      menu.setAttribute("aria-hidden", "false");
+    }
+  
+    function closeMenu(){
+      document.body.classList.remove("menu-open");
+      toggleBtn.setAttribute("aria-expanded", "false");
+      menu.setAttribute("aria-hidden", "true");
+    }
+  
+    toggleBtn.addEventListener("click", () => {
+      const isOpen = document.body.classList.contains("menu-open");
+      isOpen ? closeMenu() : openMenu();
+    });
+  
+    closeBtn.addEventListener("click", closeMenu);
+  
+    // ✅ メニュー項目を押したら閉じる（今回の要望）
+    links.forEach(a => a.addEventListener("click", closeMenu));
+  
+    // ESCで閉じる（あると便利）
+    document.addEventListener("keydown", (e) => {
+      if(e.key === "Escape") closeMenu();
+    });
+  </script>  
+
+</body>
+</html>
